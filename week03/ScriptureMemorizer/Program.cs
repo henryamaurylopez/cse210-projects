@@ -22,7 +22,7 @@ class Program
         string input01 = Console.ReadLine();
         while (!int.TryParse(input01, out wordsToHide))
         {
-            Console.WriteLine("Invalid input. Please enter a number.");
+            Console.WriteLine("Invalid entry. Please enter a number.");
             Console.WriteLine("");
             Console.Write("How many words do you want to delete each time? ");
             input01 = Console.ReadLine();
