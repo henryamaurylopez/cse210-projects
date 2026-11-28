@@ -21,6 +21,8 @@ class Program
         string input01 = Console.ReadLine();
         int wordsToHide = int.Parse(input01);
 
+        Console.Clear();
+
         while (scripture.IsCompletelyHidden() == false)
         {
             Console.WriteLine(scripture.GetDisplayText());
