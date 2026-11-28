@@ -23,6 +23,10 @@ class Program
             "Porque de tal manera amo Dios al mundo que ha dado a Su Hijo Unigenito para que todo aquel que en El cree no se pierda mas tenga vida eterna."
         );
 
+        Console.Write("How many words do you want to delete each time? ");
+        string input01 = Console.ReadLine();
+        int wordsToHide = int.Parse(input01);
+
         // Continue the game until the player quits or every word is hidden.
         while (scripture.IsCompletelyHidden() == false)
         {
@@ -36,10 +40,10 @@ class Program
             Console.Write("Click 'Enter' to hide some words from the scripture or type 'quit' to end the program. ");
 
             // Read the player's response.
-            string input = Console.ReadLine();
+            string input02 = Console.ReadLine();
 
             // End the loop if the player types quit.
-            if (input == "quit")
+            if (input02 == "quit")
             {
                 break;
             }
@@ -48,7 +52,7 @@ class Program
             Console.Clear();
 
             // Hide three more randomly selected words.
-            scripture.HideRandomWords(3);
+            scripture.HideRandomWords(wordsToHide);
         }
     }
 }
