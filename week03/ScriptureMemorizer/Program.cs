@@ -14,12 +14,20 @@ class Program
             reference,
             "Porque de tal manera amo Dios al mundo que ha dado a Su Hijo Unigenito para que todo aquel que en El cree no se pierda mas tenga vida eterna."
         );
+        int wordsToHide;
 
         Console.WriteLine(scripture.GetDisplayText());
         Console.WriteLine("");
         Console.Write("How many words do you want to delete each time? ");
         string input01 = Console.ReadLine();
-        int wordsToHide = int.Parse(input01);
+        while (!int.TryParse(input01, out wordsToHide))
+        {
+            Console.WriteLine("Invalid input. Please enter a number.");
+            Console.WriteLine("");
+            Console.Write("How many words do you want to delete each time? ");
+            input01 = Console.ReadLine();
+        }
+        wordsToHide = int.Parse(input01);
 
         Console.Clear();
 
