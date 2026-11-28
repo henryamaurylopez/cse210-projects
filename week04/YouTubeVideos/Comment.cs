@@ -16,5 +16,6 @@ public class Comment
     {
         Console.WriteLine($"{_profileName}:");
         Console.WriteLine(_commentText);
+        Console.WriteLine("");
     }
 }
