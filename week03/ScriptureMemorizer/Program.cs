@@ -1,3 +1,6 @@
+/* I added an additional feature to this program that allows the user to enter 
+the number of words that they want to hide each time that they click on 'Enter'.*/
+
 using System;
 using System.ComponentModel.DataAnnotations;
 
