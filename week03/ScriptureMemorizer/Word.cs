@@ -1,4 +1,5 @@
 using System;
+
 public class Word
 {
     private string _text;
@@ -30,7 +31,7 @@ public class Word
     {
         return _isHidden;
     }
-    
+
     public string GetDisplayText()
     {
         return _text;

@@ -1,4 +1,5 @@
 using System;
+
 public class Scripture
 {
     private Reference _reference;
@@ -42,7 +43,7 @@ public class Scripture
         }
         return displayText;
     }
-    
+
     public bool IsCompletelyHidden()
     {
         foreach (Word word in _words)

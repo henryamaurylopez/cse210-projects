@@ -1,5 +1,6 @@
 using System;
 using System.Diagnostics.Tracing;
+
 public class Reference
 {
     private string _book;
@@ -27,7 +28,7 @@ public class Reference
     {
         string withEndVerse = $"'{_book} {_chapter}:{_verse}-{_endVerse}' ";
         string noEndVerse = $"'{_book} {_chapter}:{_verse}' ";
-        
+
         if (_endVerse == 0)
         {
             return noEndVerse;

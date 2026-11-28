@@ -1,5 +1,6 @@
 using System;
 using System.ComponentModel.DataAnnotations;
+
 class Program
 {
     static void Main(string[] args)
@@ -14,7 +15,7 @@ class Program
         Console.Write("How many words do you want to delete each time? ");
         string input01 = Console.ReadLine();
         int wordsToHide = int.Parse(input01);
-        
+
         while (scripture.IsCompletelyHidden() == false)
         {
             Console.WriteLine(scripture.GetDisplayText());
