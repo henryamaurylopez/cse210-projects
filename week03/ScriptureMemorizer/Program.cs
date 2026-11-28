@@ -15,6 +15,8 @@ class Program
             "Porque de tal manera amo Dios al mundo que ha dado a Su Hijo Unigenito para que todo aquel que en El cree no se pierda mas tenga vida eterna."
         );
 
+        Console.WriteLine(scripture.GetDisplayText());
+        Console.WriteLine("");
         Console.Write("How many words do you want to delete each time? ");
         string input01 = Console.ReadLine();
         int wordsToHide = int.Parse(input01);
