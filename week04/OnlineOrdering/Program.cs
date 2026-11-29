@@ -28,7 +28,7 @@ class Program
             "Espaillat",
             "Dominican Republic"
         );
-        Customer customer02 = new Customer("Joseph Smith", address01);
+        Customer customer02 = new Customer("Henry Lopez", address02);
 
         Order order02 = new Order(customer01);
 
