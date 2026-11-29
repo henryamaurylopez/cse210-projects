@@ -50,7 +50,7 @@ public class Order
         return label;
     }
 
-    public string GetShipingLabel()
+    public string GetShippingLabel()
     {
         return $"Shipping Label:\n{_customer.GetName()}\n{_customer.GetAddress()}";
     }
