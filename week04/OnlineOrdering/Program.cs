@@ -38,16 +38,16 @@ class Program
 
         Console.WriteLine("========== ORDER 01 ==========");
 
-        Console.WriteLine(order01.GetPackingLabel);
-        Console.WriteLine(order01.GetShippingLabel);
+        Console.WriteLine(order01.GetPackingLabel());
+        Console.WriteLine(order01.GetShippingLabel());
         Console.WriteLine($"Total Cost: ${order01.GetTotalCost():F2}");
 
         Console.WriteLine("");
 
         Console.WriteLine("========== ORDER 02 ==========");
 
-        Console.WriteLine(order02.GetPackingLabel);
-        Console.WriteLine(order02.GetShippingLabel);
+        Console.WriteLine(order02.GetPackingLabel());
+        Console.WriteLine(order02.GetShippingLabel());
         Console.WriteLine($"Total Cost: ${order02.GetTotalCost():F2}");
     }
 }
