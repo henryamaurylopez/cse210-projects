@@ -13,6 +13,6 @@ public class MathAssignment: Assignment
 
     public string GetHomeworkList()
     {
-        return $"{_textbookSection} {_problems}";
+        return $"{_textbookSection}, {_problems}";
     }
 }
