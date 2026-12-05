@@ -37,11 +37,11 @@ public class Activity
     public void ShowSpinner(int seconds)
     {
         List<string> spinnerStrings = new List<string> { "|", "/", "-", "\\" };
-        DateTime startTime = DateTime.Now();
+        DateTime startTime = DateTime.Now;
         DateTime endTime = startTime.AddSeconds(seconds);
         int i = 0;
 
-        while (DateTime.Now() < endTime)
+        while (DateTime.Now < endTime)
         {
             string s = spinnerStrings[i];
 

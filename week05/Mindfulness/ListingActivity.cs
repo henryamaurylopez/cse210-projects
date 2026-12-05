@@ -62,11 +62,11 @@ public class ListingActivity : Activity
 
     private List<string> GetListFromUser()
     {
-        DateTime startTime = DateTime.Now();
+        DateTime startTime = DateTime.Now;
         DateTime endTime = startTime.AddSeconds(_duration);
         List<string> responses = new List<string>();
 
-        while (DateTime.Now() < endTime)
+        while (DateTime.Now < endTime)
         {
             Console.Write("> ");
             string response = Console.ReadLine();
