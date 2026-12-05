@@ -3,8 +3,8 @@ using System;
 public class Activity
 {
     // Attributes
-    private string _name;
-    private string _description;
+    protected string _name;
+    protected string _description;
     protected int _duration;
 
     // Constructor
