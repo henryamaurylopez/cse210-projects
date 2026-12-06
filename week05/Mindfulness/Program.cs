@@ -4,6 +4,8 @@ class Program
 {
     static void Main(string[] args)
     {
+        Console.Clear();
+
         Console.WriteLine("Menu Options:");
         Console.WriteLine("1. Start Breathing Activity");
         Console.WriteLine("2. Start Reflecting Activity");
