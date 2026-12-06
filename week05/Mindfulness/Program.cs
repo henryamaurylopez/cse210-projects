@@ -22,6 +22,7 @@ class Program
                 Console.Clear();
                 breathingActivity.Run();
                 Console.Clear();
+                Main(args);
             }
             else if (choice == "2")
             {
@@ -29,6 +30,7 @@ class Program
                 Console.Clear();
                 reflectingActivity.Run();
                 Console.Clear();
+                Main(args);
             }
             else if (choice == "3")
             {
@@ -36,11 +38,13 @@ class Program
                 Console.Clear();
                 listingActivity.Run();
                 Console.Clear();
+                Main(args);
             }
             else
             {
                 Console.WriteLine("Invalid choice. Please select a valid option.");
-                Console.WriteLine("");
+                Thread.Sleep(2000);
+                Main(args);
             }
         }
     }

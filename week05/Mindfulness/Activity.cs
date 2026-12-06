@@ -23,18 +23,20 @@ public class Activity
         Console.WriteLine(_description);
         Console.WriteLine("");
         Console.Write("How long, in seconds, would you like for your session? ");
-        _duration = int.Parse(Console.ReadLine());
+        string input = Console.ReadLine();
 
-        if (_duration <= 0)
-        {
-            Console.WriteLine("Please enter a positive number for the duration.");
-            Thread.Sleep(3000);
-            DisplayStartingMessage();
-        }
-        else if (!int.TryParse(Console.ReadLine(), out _duration))
+        if (!int.TryParse(input, out _duration))
         {
             Console.WriteLine("Please enter a valid number for the duration.");
-            Thread.Sleep(3000);
+            ShowSpinner(3);
+            Console.Clear();
+            DisplayStartingMessage();
+        }
+        else if (_duration <= 0)
+        {
+            Console.WriteLine("Please enter a positive number for the duration.");
+            ShowSpinner(3);
+            Console.Clear();
             DisplayStartingMessage();
         }
     }

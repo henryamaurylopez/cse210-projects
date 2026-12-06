@@ -78,20 +78,21 @@ public class ReflectingActivity : Activity
 
     private void DisplayQuestions()
     {
+        DateTime startTime = DateTime.Now;
+        DateTime endTime = startTime.AddSeconds(_duration);
+
         Console.WriteLine("Now ponder on each of the following questions as they relate to this experience.");
         Console.WriteLine("You may begin in:");
         ShowCountDown(5);
 
         Console.Clear();
 
-        while (_duration > 0)
+        while (DateTime.Now < endTime)
         {
             string question = GetRandomQuestion();
             Console.Write($"> {question} ");
             ShowSpinner(15);
             Console.WriteLine("");
-
-            _duration -= 15;
         }
     }
 }

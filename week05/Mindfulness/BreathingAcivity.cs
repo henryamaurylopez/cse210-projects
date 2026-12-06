@@ -14,14 +14,18 @@ public class BreathingActivity : Activity
     {
         DisplayStartingMessage();
 
+        int time = _duration;
+
         Console.Clear();
 
         Console.WriteLine("Get ready...");
         ShowSpinner(3);
+        
+        Console.WriteLine("");
 
-        while (_duration > 0)
+        while (time > 0)
         {
-            Console.Write("Breath in...");
+            Console.WriteLine("Breath in...");
             ShowCountDown(4);
 
             Console.WriteLine("Now breath out...");
@@ -29,7 +33,7 @@ public class BreathingActivity : Activity
 
             Console.WriteLine("");
 
-            _duration -= 8;
+            time -= 8;
         }
 
         DisplayEndingMessage();
