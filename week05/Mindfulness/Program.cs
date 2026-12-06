@@ -40,6 +40,17 @@ class Program
                 Console.Clear();
                 Main(args);
             }
+            else if (choice == "4")
+            {
+                Console.WriteLine("Thank you for using the Mindfulness Program. Goodbye!");
+                break;
+            }
+            else
+            {
+                Console.WriteLine("Invalid choice. Please select a valid option.");
+                Thread.Sleep(2000);
+                Main(args);
+            }
             else
             {
                 Console.WriteLine("Invalid choice. Please select a valid option.");
