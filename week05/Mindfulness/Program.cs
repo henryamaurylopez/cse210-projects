@@ -17,21 +17,28 @@ class Program
             if (choice == "1")
             {
                 BreathingActivity breathingActivity = new BreathingActivity();
+                Console.Clear();
                 breathingActivity.Run();
+                Console.Clear();
             }
             else if (choice == "2")
             {
                 ReflectingActivity reflectingActivity = new ReflectingActivity();
+                Console.Clear();
                 reflectingActivity.Run();
+                Console.Clear();
             }
             else if (choice == "3")
             {
                 ListingActivity listingActivity = new ListingActivity();
+                Console.Clear();
                 listingActivity.Run();
+                Console.Clear();
             }
             else
             {
                 Console.WriteLine("Invalid choice. Please select a valid option.");
+                Console.WriteLine("");
             }
         }
     }
