@@ -48,6 +48,8 @@ public class ReflectingActivity : Activity
         DisplayPrompt();
         DisplayQuestions();
 
+        Console.WriteLine("");
+
         DisplayEndingMessage();
     }
 
