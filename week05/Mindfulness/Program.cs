@@ -18,7 +18,7 @@ class Program
             Console.Write("Select a choice from the menu: ");
 
             choice = Console.ReadLine();
-            
+
             if (choice == "1")
             {
                 BreathingActivity breathingActivity = new BreathingActivity();
@@ -40,10 +40,17 @@ class Program
                 listingActivity.Run();
                 Console.Clear();
             }
+            else if (choice == "4")
+            {
+                Console.WriteLine("Thank you for using the Mindfulness Program. Goodbye!");
+                Console.WriteLine("");
+                Thread.Sleep(2000);
+            }
             else
             {
                 Console.WriteLine("Invalid choice. Please select a valid option.");
                 Thread.Sleep(2000);
+                Console.Clear();
             }
         }
     }
