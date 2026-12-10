@@ -2,7 +2,7 @@ using System;
 using System.Drawing;
 using System.Runtime.InteropServices;
 
-class Program
+partial class Program
 {
     static void Main(string[] args)
     {
