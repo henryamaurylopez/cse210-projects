@@ -1,6 +1,6 @@
 using System;
 
-public class Activity
+public abstract class Activity
 {
     private string _activityType;
     private DateTime _date;
