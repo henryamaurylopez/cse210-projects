@@ -6,7 +6,7 @@ public class Activity
     private DateTime _date;
     private double _duration;
 
-    public Activity(string activityType, DateTime date, int minutes)
+    public Activity(string activityType, DateTime date, double minutes)
     {
         _activityType = activityType;
         _date = date;

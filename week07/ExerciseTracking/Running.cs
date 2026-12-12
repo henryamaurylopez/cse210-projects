@@ -4,7 +4,7 @@ public class Running : Activity
 {
     private double _distance;
 
-    public Running(DateTime date, int minutes, double distance) : base("Running", date, minutes)
+    public Running(DateTime date, double minutes, double distance) : base("Running", date, minutes)
     {
         _distance = distance;
     }
@@ -16,6 +16,11 @@ public class Running : Activity
 
     public override double GetSpeed()
     {
-        return (_distance / {GetDuration()}) * 60;
+        return (_distance / GetDuration()) * 60;
+    }
+
+    public override double GetPace()
+    {
+        return GetDuration() / _duration;
     }
 }
