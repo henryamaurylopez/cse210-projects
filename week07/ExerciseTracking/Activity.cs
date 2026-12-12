@@ -13,7 +13,7 @@ public abstract class Activity
         _duration = minutes;
     }
 
-    public string GetDuration()
+    public double GetDuration()
     {
         return _duration;
     }
