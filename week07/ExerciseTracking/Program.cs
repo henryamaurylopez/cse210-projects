@@ -10,12 +10,12 @@ class Program
         activities.Add(new Cycling(new DateTime(2026, 12, 12), 45, 20));
         activities.Add(new Swimming(new DateTime(2026, 12, 13), 60, 20));
 
+        Console.WriteLine("---------------------------------------------------------------------------------------------");
         foreach (Activity activity in activities)
         {
-            Console.WriteLine("-------------------------------");
             Console.WriteLine(activity.GetSummary());
-            Console.WriteLine("-------------------------------");
-            Console.WriteLine("");
         }
+        Console.WriteLine("---------------------------------------------------------------------------------------------");
+        Console.WriteLine("");
     }
 }
