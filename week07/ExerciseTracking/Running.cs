@@ -21,6 +21,6 @@ public class Running : Activity
 
     public override double GetPace()
     {
-        return GetDuration() / _duration;
+        return GetDuration() / _distance;
     }
 }
